@@ -39,4 +39,5 @@
 #### Database
 - เลือกใช้ noSql โดยใช้ mongoDB เป็น database หลัก
 - ออกแบบ Collection สำหรับเก็บข้อมูล
-
+    - Collection User => เก็บข้อมูล user ไว้ตรวจสอบข้อมูล
+    - Collection Reserve => เก็บข้อมูลการจองวัคซีน
