@@ -34,5 +34,9 @@
     - Mocha.js ทดสอบการดึงข้อมูล
     - Chai.js ใช้สำหรับจำลอง server
     - postman ใช้ทดสอบ API
-- Deploy 
+- Deploy
+
+#### Database
+- เลือกใช้ noSql โดยใช้ mongoDB เป็น database หลัก
+- ออกแบบ Collection สำหรับเก็บข้อมูล
 
